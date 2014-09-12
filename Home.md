@@ -11,13 +11,13 @@ Each graphical API by which a device driver is being addressed has its own State
 
 ![basically, Gallium does this.](http://igortrindade.files.wordpress.com/2010/06/diagram1.jpeg)
 
-**What do i need to run Nine?**
+**What do I need to run Nine?**
 
 Basically, you need a opensource driver, a patched mesa, a patched wine and a compatible card.
 actually we have some compatibility issues with a lot of cards (eg: those who only run pixel shader 2.0)
 and we do not have a large database about wich card gonna run nine ([Info About known and supported hardware](https://wiki.ixit.cz/d3d9_supported_hardware))
 
-**So, how i can get nine?**
+**So, how I can get nine?**
 
 You can use precompiled packages in ubuntu and debian, we already have a package for patched mesa on AUR for Archlinux, and Gentoo have the ixit overlay with patched wine and mesa.
 
