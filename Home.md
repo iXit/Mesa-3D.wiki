@@ -22,3 +22,16 @@ and we do not have a large database about wich card gonna run nine ([Info About 
 You can use precompiled packages in ubuntu and debian, we already have a package for patched mesa on AUR for Archlinux, and Gentoo have the ixit overlay with patched wine and mesa.
 
 For more information please visit : [Ixit Wiki](https://wiki.ixit.cz/).
+
+**Bugreports**
+
+Please always include the WINE version, and MESA version as well as the card you are using.
+Try to generate a backtrace or provide a MESA debug log.
+You can use apitrace to record the game and playback the GPU commands on other machines, helping developers that doesn't have access to the game.
+
+Additional information:
+Does it happen on other vendors ? - Nividia, AMD, LLVMPIPE ?
+Does it happen on wine staging ? - Is it a staging bug ?
+Does it happen on vanilla wine ? - Is it a wine bug ?
+How does it look on Windows ? - Is it a game bug ?
+Is it a regression ?
