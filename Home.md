@@ -18,7 +18,7 @@ Each graphical API by which a device driver is being addressed has its own State
 
 * A working Wine setup
 * A compatible graphics card and game
-* Your graphic card must the *Mesa* driver, and in particular the driver must implement the *Gallium* API.
+* Your graphic card must use the *Mesa* driver, and in particular the driver must implement the *Gallium* API.
 * *Mesa* must have been build with support for *Gallium Nine*. Remember most D3D9 games are 32 bits, and thus you need a 32bits driver.
 * Your Wine version should include patches to enable Gallium Nine (depending on your Linux distribution, you should be able to find ready-to-use packages). Else use https://github.com/iXit/wine-nine-standalone which adds support on top of any Wine installation. For those who don't want to compile anything, the precompiled binaries work on top of most distributions: https://github.com/iXit/wine-nine-standalone/releases. Yet another alternative is to use winetricks (easiest solution if you are allergic to command line). Indeed winetricks packages some prepackaged wine-nine-standalone.
 Once your Wine includes Gallium Nine support, it must be actived. It can be done (depending on the setup) either with the GUI displayed by the command 'wine ninewinecfg' or in the main wine GUI 'winecfg'. If you launch your game in a terminal, a green message indicates if Gallium Nine is used.
