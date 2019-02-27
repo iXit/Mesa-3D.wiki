@@ -34,12 +34,12 @@ Report bugs at: [[https://github.com/iXit/Mesa-3D/issues]]
 **Gallium Nine Options**
 
 Options in common with other Mesa drivers:
-. Setting the GPU to use in Multi-GPU systems. This can be done with the env var 'DRI_PRIME=1' which will force the use of a different GPU than the main one. More precise control can be done with the env var device_id which takes the ID_PATH_TAG field obtained with udevadm info /dev/dri/render* . device_id is a drirc setting and thus can be set for specific games in the ~/.drirc config file.
-. Disable vsync / Force vsync: This can be done with the env var / drirc setting vblank_mode=0 (to disable) or =3 (to force)
+* Setting the GPU to use in Multi-GPU systems. This can be done with the env var 'DRI_PRIME=1' which will force the use of a different GPU than the main one. More precise control can be done with the env var device_id which takes the ID_PATH_TAG field obtained with udevadm info /dev/dri/render* . device_id is a drirc setting and thus can be set for specific games in the ~/.drirc config file.
+* Disable vsync / Force vsync: This can be done with the env var / drirc setting vblank_mode=0 (to disable) or =3 (to force)
 
 Specific options:
-. Overriding vendor info. Some games have different paths on different cards. For example Skyrim won't render water properly on Nvidia, since it wants to use specific Nvidia api not available on Wine. You shouldn't expect perf gains with this option, but it may help with some game issues. override_vendorid is a env var / drirc setting. override_vendorid=4318 advertises Nvidia, override_vendorid=4098 AMD and override_vendorid=32902 Intel.
-. Forcing/Disabling Internal multithreading. Gallium Nine uses a worker thread for most calls to hide overhead. This can be forced with csmt_force=1 and disabled with csmt_force=0. By default it is enabled on graphic drivers which are known to be multithreading-safe for the Gallium API.
-. Control of backbuffer behaviour and throttling. By default, Gallium mimicks the behaviour of D3D9 backbuffers, but you may want to use slightly different behaviours.
+* Overriding vendor info. Some games have different paths on different cards. For example Skyrim won't render water properly on Nvidia, since it wants to use specific Nvidia api not available on Wine. You shouldn't expect perf gains with this option, but it may help with some game issues. override_vendorid is a env var / drirc setting. override_vendorid=4318 advertises Nvidia, override_vendorid=4098 AMD and override_vendorid=32902 Intel.
+* Forcing/Disabling Internal multithreading. Gallium Nine uses a worker thread for most calls to hide overhead. This can be forced with csmt_force=1 and disabled with csmt_force=0. By default it is enabled on graphic drivers which are known to be multithreading-safe for the Gallium API.
+* Control of backbuffer behaviour and throttling. By default, Gallium mimicks the behaviour of D3D9 backbuffers, but you may want to use slightly different behaviours.
 throttle_value=0 will give lower fps, but lowest frame lag.
 thread_submit=true tearfree_discard=true will give 'triple buffering' behaviour. Framerate can be above the refresh rate, while not having any screen tearing. Some games have buggy physics with vsync, and thus this can be used as replacement. This is also known to prevent glitches on some 4K screens.
