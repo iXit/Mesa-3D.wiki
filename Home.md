@@ -24,16 +24,16 @@ Each graphical API by which a device driver is being addressed has its own State
 Once your Wine includes Gallium Nine support, it must be actived. It can be done (depending on the setup) either with the GUI displayed by the command 'wine ninewinecfg' or in the main wine GUI 'winecfg'. If you launch your game in a terminal, a green message indicates if Gallium Nine is used.
 
 On a complete installation, 'find /usr | grep d3dadapter' will return something similar to:
-    /usr/lib32/d3d/d3dadapter9.so.1.0.0
-    /usr/lib32/d3d/d3dadapter9.so
-    /usr/lib32/d3d/d3dadapter9.so.1
-    /usr/lib/d3d/d3dadapter9.so.1.0.0
-    /usr/lib/d3d/d3dadapter9.so
-    /usr/lib/d3d/d3dadapter9.so.1
-    /usr/include/d3dadapter
-    /usr/include/d3dadapter/drm.h
-    /usr/include/d3dadapter/d3dadapter9.h
-    /usr/include/d3dadapter/present.h
+>     /usr/lib32/d3d/d3dadapter9.so.1.0.0
+>     /usr/lib32/d3d/d3dadapter9.so
+>     /usr/lib32/d3d/d3dadapter9.so.1
+>     /usr/lib/d3d/d3dadapter9.so.1.0.0
+>     /usr/lib/d3d/d3dadapter9.so
+>     /usr/lib/d3d/d3dadapter9.so.1
+>     /usr/include/d3dadapter
+>     /usr/include/d3dadapter/drm.h
+>     /usr/include/d3dadapter/d3dadapter9.h
+>     /usr/include/d3dadapter/present.h
 You usually need both a .so among the 32 bits libs and among the 64 bits libs. The .h files are required to compile wine-nine-standalone, but are not needed else.
 
 **Bugreports**
