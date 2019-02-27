@@ -11,9 +11,6 @@ Gallium Nine only implements D3D9, which means it won't be able to interact with
 
 While Wine has closed the gap over the years, Gallium Nine is often running faster than Wine's implementation, while using less CPU. Though some games may work only with Wine (And the opposite is true as well. The Sims2 for example works only with Gallium Nine). Some games may have glitches on one implementation and not on the other, and vice-versa. Hopefully over the years both implementation will become glitch free.
 
-Most open-source drivers were migrated to Gallium framework. Thanks to Gallium framework is possible simply extend all drivers, by state trackers (ST) with different functionality.
-Each graphical API by which a device driver is being addressed has its own State Tracker, e.g. there is a Gallium3D State Tracker for OpenGL and a different one for Direct3D or GLX. Each State Tracker contains an implementation of the Gallium3D State Tracker Interface, and is unique, this means is shared by all existent Gallium3D device drivers.
-
 **What do I need to run Nine?**
 
 * A working Wine setup
