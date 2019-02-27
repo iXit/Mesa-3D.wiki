@@ -9,7 +9,7 @@ The Gallium API is an adequate abstraction level to implement D3D9, as it is bot
 
 Gallium Nine only implements D3D9, which means it won't be able to interact with other D3D versions, unlike wine. A few apps will thus require wine. On the other hand, this simplifies the implementation, which helped make it efficient and low overhead.
 
-While Wine has closed the gap over the years, Gallium Nine is often running faster than Wine's implementation, while using less CPU. Though some games may work only with Wine (And the opposite is true as well. The Sims2 for example works only with Gallium Nine). Some games may have glitches on one implementation and not on the other, and vice-versa. Hopefully over the years both implementation will become glitch free.
+While Wine has closed the gap over the years, Gallium Nine is often running faster than Wine's implementation, while using less CPU, and having smoother gameplay. Though some games may work only with Wine (And the opposite is true as well. The Sims2 for example works only with Gallium Nine). Some games may have glitches on one implementation and not on the other, and vice-versa. Hopefully over the years both implementation will become glitch free.
 
 **What do I need to run Nine?**
 
